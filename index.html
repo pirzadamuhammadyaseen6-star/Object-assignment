@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Q 1
+        let student = {
+            Name: "Yaseen",
+            Age: "18",
+            City: "Sukkur"
+    };
+    document.write(JSON.stringify(student));
+
+document.write("<br>")
+
+
+// Q 2
+let employees = [
+  { name: "Yaseen", department: "HR", salary: 5000 },
+  { name: "Pirzada", department: "IT", salary: 6000 },
+  { name: "Muhammad Yaseen", department: "Marketing", salary: 7000 }
+];
+document.write(employees[1].name);
+document.write(employees[2].salary);
+
+
+document.write("<br>")
+
+// Q 3
+    let product = {
+Title: "English",
+Price: "1k",
+Category: "English"
+};
+for (let key in product) {
+document.write(key + " : " + product[key]);
+};
+
+
+document.write("<br>")
+
+
+
+// Q 4
+let user = {
+
+skills: ["HTML", "CSS", "JS", "Ms Office"]
+};
+document.write(user.skills[0]);
+
+
+
+document.write("<br>")
+
+
+
+// Q 5
+let car = {
+    Brand: "BMW",
+    Model: "25",
+    Year: "2026",
+    colour: "White"
+};
+
+
+let keys = Object.keys(car);
+for (let key in keys) {
+document.write(key + " : " + keys[key] + "<br>");
+}
+
+
+
+//  Q 6
+let book = {
+  title: "JavaScript Basics",
+  author: "Ali Khan",
+  price: 1200
+};
+let values = Object.values(book);
+
+for (let i = 0; i < values.length; i++) {
+  document.write(values[i]);
+};
+
+
+
+document.write("<br>");
+
+
+
+//  Q 7
+let order = {
+    orderid : 693513,
+    CustomerName: "Talha",
+    TotalAmount: "1200k"
+};
+document.write(JSON.stringify(order))
+
+
+
+
+document.write("<br>");
+
+
+
+
+//   Q 8
+
+
+
+
+
+// Q 9
+
+let company = {
+  companyName: "Tech Solutions",
+  location: "Karachi",
+  employees: [
+    { name: "Yaseen", id: 1 },
+    { name: "Talha", id: 2 },
+    { name: "Mudasir", id: 3 }
+  ]
+};
+
+
+document.write(company.companyName + "</h3>");
+
+
+company.employees.forEach(emp => {
+  document.write(emp.name + "<br>");
+});
+
+
+
+
+// Q 10
+let products = [
+  { id: 1, name: "Laptop", price: 120000, stock: 5 },
+  { id: 2, name: "Mouse", price: 1500, stock: 0 },
+  { id: 3, name: "Keyboard", price: 3500, stock: 8 }
+];
+
+
+products.forEach(p => document.write(p.name + "<br>"));
+
+
+document.write("Total: " + products.length + "<br>");
+
+
+document.write(JSON.stringify(products) + "<br>");
+
+
+products
+  .filter(p => p.stock === 0)
+  .forEach(p => document.write("Out: " + p.name + "<br>"));
+
+
+
+    </script>
+</body>
+</html>
